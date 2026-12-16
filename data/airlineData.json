@@ -22,12 +22,12 @@
   {
     "category": "Credit",
     "airline": "Fly Jinnah",
-    "discount": "PKR 500",
+    "discount": "PKR 500 / 0.5%",
     "logo": "FJlogo.png",
     "note": "Int & Dom Flights",
     "notification": "Per Pax PSF",
     "validity": "2026-12-31",
-    "instructions": ""
+    "instructions": "on Dom Flights PKR 500 and Int Flights 0.5% on face value"
   },
   {
     "category": "Credit",
@@ -52,30 +52,30 @@
   {
     "category": "Credit",
     "airline": "Flynas",
-    "discount": "PKR 500",
+    "discount": "0.5%",
     "logo": "XYlogo.png",
     "note": "",
-    "notification": "Per Pax PSF",
+    "notification": "Per Pax PSF on Face Value",
     "validity": "2026-12-31",
     "instructions": "if booked from Portal direct issuance will be done Portal will ask for OTP please contact us to get OTP and auto ticket issued"
   },
   {
     "category": "Credit",
     "airline": "Salam Air",
-    "discount": "PKR 1000",
+    "discount": "0.5%",
     "logo": "OVlogo.png",
     "note": "",
-    "notification": "Per Pax PSF",
+    "notification": "Per Pax PSF on Face Value",
     "validity": "2026-12-31",
     "instructions": ""
   },
   {
     "category": "Credit",
     "airline": "Flyadeal",
-    "discount": "PKR 500 ",
+    "discount": "0.5%",
     "logo": "FYlogo.png",
     "note": "Admin Fee $ 10",
-    "notification": "Per Pax PSF",
+    "notification": "Per Pax PSF on Face Value",
     "validity": "2026-12-31",
     "instructions": ""
   },
@@ -202,10 +202,10 @@
   {
     "category": "Credit",
     "airline": "Jazeera Air",
-    "discount": "PKR 500",
+    "discount": "0.5%",
     "logo": "J9logo.png",
     "note": "",
-    "notification": "Per Pax PSF",
+    "notification": "Per Pax PSF on Face Value",
     "validity": "2026-12-31",
     "instructions": "Jazeera Air booking hold for 20 Minutes after booking from Web Portal"
   },
