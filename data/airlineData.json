@@ -132,22 +132,22 @@
   {
     "category": "Credit",
     "airline": "Saudia Arabian Airlines",
-    "discount": "-3.5%",
+    "discount": "-1%",
     "logo": "SVlogo.png",
     "note": "GDS Discount Applicable",
-    "notification": "GDS / NDC Fares",
+    "notification": "NDC Fares Only",
     "validity": "2026-12-31",
-    "instructions": "offer outbound till 31stDec26 inbound 2027 is included"
+    "instructions": ""
   },
   {
     "category": "Credit",
     "airline": "Saudia Arabian Airlines",
-    "discount": "-2%",
+    "discount": "Face Value",
     "logo": "SVlogo.png",
     "note": "GDS Discount Applicable",
-    "notification": "GDS NDC Fares",
-    "validity": "2026-12-21",
-    "instructions": "Valid Until 2027"
+    "notification": "GDS Fares",
+    "validity": "2026-12-31",
+    "instructions": ""
   },
   {
     "category": "Credit",
